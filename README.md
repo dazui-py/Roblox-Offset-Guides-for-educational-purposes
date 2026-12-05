@@ -1,22 +1,25 @@
 # Roblox-Offsets-Guides-for-educational-purposes
 
 
-> [!NOTE]
-> Repository with various Roblox offsets guides, explaining how to find them and what they're used for internally.
+
+Repository with various Roblox offsets guides, explaining how to find them and what they're used for internally.
 
 **NOTE**: I use community driven offset names, so if something is named weirdly, or doesn't match the function it is NOT my fault, I simply make guides, but I don't make up the names.
 
-**Updated to version-a6be0dc9d0dd480e** (latest)
+> [!INFO]
 
-**Updated to the latest version.**
+> **Updated to version-a6be0dc9d0dd480e** (latest)
+>
+> **Updated to the latest version.**
 
 # DISCLAIMER
 
-What is provided in this repository is purely for **educational purposes**, the author **does not support any types of client modification**.
-
-**The author takes no liability or responsibility** for how information provided in this repository is used. As stated before, the author is completely against client modifications.
-
-**Using this with malicious intent directly violates Roblox™ Terms of Service (ToS), which may result in account termination.** Any information about use of this data with malicious intent will be reported by the author.
+> [!CAUTION]
+> What is provided in this repository is purely for **educational purposes**, the author **does not support any types of client modification**.
+>
+> **The author takes no liability or responsibility** for how information provided in this repository is used. As stated before, the author is completely against client modifications.
+>
+> **Using this with malicious intent directly violates Roblox™ Terms of Service (ToS), which may result in account termination.** Any information about use of this data with malicious intent will be reported by the author.
 
 Roblox™ employees and engineers are directly allowed to use this repository to patch whatever they need. Furthermore, **if requested the repository will be taken down as soon as the author sees the notice. The author will fully cooperate under any circumstances.**
 
