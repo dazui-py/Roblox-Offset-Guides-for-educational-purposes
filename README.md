@@ -23,13 +23,14 @@ Repository with various Roblox offsets guides, explaining how to find them and w
 
 Roblox™ employees and engineers are directly allowed to use this repository to patch whatever they need. Furthermore, **if requested the repository will be taken down as soon as the author sees the notice. The author will fully cooperate under any circumstances.**
 
-For any issues or information you can directly contact me using information below:
-
-**DISCORD:** `papernikky`
-
-**EMAIL:** [nikky@nikky.me](mailto:nikky@nikky.me)
-
-**Do not be scared to contact me if you have questions or issues, I'm always happy to help!**
+> [!IMPORTANT]
+>For any issues or information you can directly contact me using information below:
+>
+>**DISCORD:** `papernikky`
+>
+>**EMAIL:** [nikky@nikky.me](mailto:nikky@nikky.me)
+>
+>**Do not be scared to contact me if you have questions or issues, I'm always happy to help!**
 
 If you found this interesting, a star would be appreciated.
 
