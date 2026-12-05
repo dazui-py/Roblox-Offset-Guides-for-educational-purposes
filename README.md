@@ -7,7 +7,7 @@ Repository with various Roblox offsets guides, explaining how to find them and w
 
 **Updated to version-a6be0dc9d0dd480e** (latest)
 
-**Updated to latest version. **
+**Updated to latest version.**
 
 # DISCLAIMER
 
