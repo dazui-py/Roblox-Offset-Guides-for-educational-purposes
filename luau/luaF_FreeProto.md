@@ -96,17 +96,13 @@ LABEL_17:
   return v4;
 ```
 
-function with 5 args under != 0 or under v_ + 14400
+in there scroll to the very bottom
 
 ```c
-        {
-          if ( ((*v15 ^ 3) & v26) != 0 )
-          {
-            *v15 = v25 | *v15 & 0xF8;
           }
           else
           {
-            sub_2394280(a1, a2: v15, a3: v5);
+            sub_2463260(a1, a2: v15, a3: v5); // search for this, it will be over if ( --v__ == 0 ), which is also the last rva in the function
             if ( --v23 == 0 )
             {
 LABEL_16:
