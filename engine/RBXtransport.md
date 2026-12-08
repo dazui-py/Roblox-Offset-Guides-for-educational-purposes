@@ -366,13 +366,21 @@ offset is 0x74FA7C8
 
 # UseRbxTransportClient 
 
-string `UseRbxTransportClient` second xref
+string `RbxTransportDisabled` double click first xref
 
 ```asm
-.rdata:0000000006F684E0 off_6F684E0     dq offset aUserbxtranspor_0
-.rdata:0000000006F684E0                                         ; DATA XREF: ls:off_92F00F0↓o
-.rdata:0000000006F684E0                                         ; "UseRbxTransportClient"
+.rdata:0000000007890720 aRbxtransportdi db 'RbxTransportDisabled',0
+.rdata:0000000007890720                                         ; DATA XREF: sub_4C473F0+57↑o
 ```
+
+decompile:
+```c
+  v2 = byte_8581128; <-- UseRbxTransportClient
+  v3 = byte_8581128 != 0 && a1[5] != 0; <-- UseRbxTransportClient
+  v4 = "RbxTransportDisabled"; 
+```
+
+so UseRbxTransportClient is 0x8581128. Remember this one can shift a bit between versions
 
 that off_ or whatever will be there, is the offset, so there offset is 0x6F684E0
 
