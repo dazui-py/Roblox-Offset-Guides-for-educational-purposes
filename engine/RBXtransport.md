@@ -380,7 +380,7 @@ decompile:
   v4 = "RbxTransportDisabled"; 
 ```
 
-so UseRbxTransportClient is 0x8581128, this one can shift a bit between versions
+so UseRbxTransportClient is 0x8581128. Remember this one can shift a bit between versions
 
 that off_ or whatever will be there, is the offset, so there offset is 0x6F684E0
 
