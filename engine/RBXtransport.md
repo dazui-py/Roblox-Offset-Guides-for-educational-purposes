@@ -375,14 +375,13 @@ string `RbxTransportDisabled` double click first xref
 
 decompile:
 ```c
-  v2 = byte_8581128; <-- UseRbxTransportClient
-  v3 = byte_8581128 != 0 && a1[5] != 0; <-- UseRbxTransportClient
+  v2 = byte_8581128; // <-- UseRbxTransportClient
+  v3 = byte_8581128 != 0 && a1[5] != 0; // <-- UseRbxTransportClient
   v4 = "RbxTransportDisabled"; 
 ```
 
-so UseRbxTransportClient is 0x8581128. Remember this one can shift a bit between versions
+that off_ or whatever will be there, is the offset, so UseRbxTransportClient is 0x8581128. Remember this one can shift a bit between versions (ai? jk)
 
-that off_ or whatever will be there, is the offset, so there offset is 0x6F684E0
 
 
 # FailureFallbackToRbxTransport
