@@ -4,31 +4,26 @@
 
 search for string `Current asset id is %lld` (or `current identity`), first xref 
 ```c
-  }
-  if ( (unsigned int)sub_2407640(a1, a2: v4) != 0 )
-  {
-    if ( *(_QWORD *)(*(_QWORD *)(a1 + 72) + 8LL) >= **(_QWORD **)(a1 + 72) )
-      sub_2395AB0(a1, a2: 1); // <-- look for this
-    v4 = *(_QWORD *)(a1 + 96) - 16LL;
+    {
+      LOBYTE(v7) = 1;
+      sub_2464BB0(a1, a2: v7); // luaC_Step
+    }
+    v4 = *(_QWORD *)(a1 + 56) - 16LL;
 LABEL_10:
-    v6 = (const char *)(*(_QWORD *)v4 + 24LL);
+    v8 = (const char *)(*(_QWORD *)v4 + 24LL);
     goto LABEL_11;
   }
-  v6 = nullptr;
+  v8 = nullptr;
 LABEL_11:
-  v7 = v9;
-  sub_1C98240(a1: 0, a2: "%s %d", v6, (_DWORD)v9); 
+  v9 = v11;
+  sub_1D4F3E0(a1: 0, a2: "%s %d", v8, (_DWORD)v11);
 LABEL_13:
-  if ( v7 == 5 && *((_QWORD *)&v9 + 1) != 0 )
-    sub_1C98240(a1: 0, a2: "Current asset id is %lld", *((_QWORD *)&v9 + 1)); // <-- you're there
+  if ( v9 == 5 && *((_QWORD *)&v11 + 1) != 0 )
+    sub_1D4F3E0(a1: 0, a2: "Current asset id is %lld", *((_QWORD *)&v11 + 1)); // <-- you're theere
   return 0;
 ```
 
-just look for rva that is under other rva that has != 0
-
-<img width="508" height="177" alt="image" src="https://github.com/user-attachments/assets/df9fe821-5915-4e1b-b940-4bd1dba99507" />
-
-as this image suggests, under != 0
+it'll just be under the lobyte
 
 <details>
 
