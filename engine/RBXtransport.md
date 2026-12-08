@@ -402,53 +402,75 @@ string `failureFallbackToRbxTransport`, first xref
 stringy ```"[DFLog::RbxTransportQuicServerSocket] QuicServerSocket invalid retry token from {}"``` first xref decompile
 
 ```c
-LABEL_75:
-    v58 = sub_21994E0( // <-- DOUBLE CLICK THIIHIISHGA
-            a1: (_QWORD *)a4,
-            a2: v35,
-            a3: v13,
-            a4: a1 + 289,
-            a5: 32,
-            a6: *(_DWORD *)(a3 + 104),
-            a7: v56,
-            a8: v57,
-            a9: (size_t *)a3,
-            a10: v70,
-            a11: a6);
-    if ( v58 == 0 )
-    {
-      sub_71F5A0(a1: v85);
-      v86 = 0;
-      v34 = 1;
-      goto LABEL_124;
-    }
-    if ( (unsigned __int8)qword_7DE5FE8 >= 6u && BYTE1(qword_7DE5FE8) >= 6u )
-    {
-      *(_QWORD *)&v75 = &byte_7A01040;
-      v59 = (__int64 *)sub_2113D90(a1: a2, a2: v83);
-      __eh34_enter_wind_state(0, 1);
-      v71 = "[DFLog::RbxTransportQuicServerSocket] QuicServerSocket invalid retry token from {}";
-      v61 = -1;
-      do
+LABEL_73:
+        sub_2658760(a1: v93, a2: a1 + 289, a3: &v84);
+        v41 = v94;
+        if ( v94 == 0 )
+          goto LABEL_76;
+        if ( (unsigned int)sub_2692610( // <-- this is the target function
+                             a1: v7,
+                             a2: *(_QWORD *)(a3 + 72),
+                             a3: *(_QWORD *)(a3 + 80),
+                             a4: (unsigned int)v93,
+                             a5: 32,
+                             a6: *(_DWORD *)(a3 + 104),
+                             a7: (__int64)v39,
+                             a8: v40,
+                             a9: a3) != 0 )
+        {
+          v41 = v94;
+LABEL_76:
+          if ( byte_855BE98 != 0 )
+          {
+            if ( v41 != 0 )
+            {
+              ++*(_QWORD *)(a1 + 656);
+              if ( (unsigned __int8)qword_855C020 < 6u || BYTE1(qword_855C020) < 6u )
+                goto LABEL_108;
+              v49 = (__int64 *)sub_2620BF0(a1: a2, a2: v99);
+              *(_QWORD *)&v81 = "[DFLog::RbxTransportQuicServerSocket] QuicServerSocket invalid retry token from {}"; // <-- you're there
+              v51 = -1;
+              do 
 ```
 
-see that big function with logs of arguments after label_ and before if v__ == 0, double click that, in that fuinction scroll to the very bottom
+see that big function with logs of arguments, it'll be under if ( v__ == 0) and under goto LABEL___ and that'll be the function you'll need to double click and scroll till the very end
 
 ```c
-  if ( (unsigned int)sub_219A050(a1: &v29, a2: v31, a3: v38, a4: v22) != 0 )
+  v20 = sub_804370(a1: v13);
+  v21 = sub_6121B70(a1: v13);
+  v22 = v21;
+  if ( (unsigned int)sub_26921C0(
+                       a1: (unsigned int)v38,
+                       a2: v20,
+                       a3: (unsigned int)v32,
+                       a4: v21,
+                       a5: (__int64)&v29,
+                       a6: a4,
+                       a7: a5,
+                       a8: v14) != 0 )
     return 0xFFFFFFFFLL;
-  v25 = sub_219A780(
-          a1: (__int64)&v35,
-          a2: v31,
-          a3: &v29,
+  v33[0] = HIBYTE(a6);
+  v33[1] = BYTE2(a6);
+  v33[2] = BYTE1(a6);
+  v33[3] = a6;
+  sub_63E8F20(a1: v34, a2: v30, a3: a8);
+  v23 = &v34[a8];
+  sub_63E8F20(a1: v23, a2: a9 + 1, a3: *a9);
+  v24 = &v23[*a9];
+  if ( (unsigned int)sub_26930E0(a1: &v29, a2: v31, a3: v38, a4: v22) != 0 )
+    return 0xFFFFFFFFLL;
+  v25 = sub_2693A30( // <-- RBXTransportDecrypt
+          a1: (unsigned int)&v35,
+          a2: (unsigned int)v31,
+          a3: (unsigned int)&v29,
           a4: v15,
-          a5: 0x2Du,
-          a6: v32,
+          a5: 45,
+          a6: (__int64)v32,
           a7: v28,
           a8: (__int64)v33,
           a9: v24 - v33);
   if ( v29 != 0 )
-    sub_5BDD2A0();
+    sub_612C2A0();
   if ( v25 != 0 )
     return 0xFFFFFFFFLL;
   v26 = v35;
@@ -456,12 +478,11 @@ see that big function with logs of arguments after label_ and before if v__ == 0
     return 0xFFFFFFFFLL;
   *a1 = v35;
   if ( v26 != 0 )
-    memmove(a1: a1 + 1, Src: v36, Size: v26);
-  return 0;
+    sub_63E8F20(a1: a1 + 1, a2: v36, a3: v26);
+  return 0; // <-- end of the function
 ```
 
-see that 9 arg function and after if __ != 0? thats the RBXTransportDecrypt
-
+see that 9 arg function? it'll be located after return 0xFFFFFFFFLL and above if ( v__ != 0), that's the RBXTransportDecrypt, so offset would be 0x2693A30
 
 # RBXTransportEncrypt
 
@@ -498,7 +519,7 @@ scroll to the very bottom
   *a1 = -74;
   if ( (unsigned int)sub_2199E80(a1: &v28, a2: &v29, a3: v42, a4: v20) != 0 )
     return -1;
-  v24 = sub_219A5D0(
+  v24 = sub_219A5D0( // <-- RBXTransportEncrypt
           a1: (__int64)(a1 + 1),
           a2: &v29,
           a3: &v28,
