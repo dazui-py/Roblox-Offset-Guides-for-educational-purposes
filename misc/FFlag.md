@@ -3,46 +3,50 @@
 search for string `= Error-not-set`, first xref, scroll up:
 
 ```c
-  if ( (unsigned __int8)sub_498CD90(a1: qword_8A927F8, (_DWORD)a2, a3, a4: 127, a5: 0, a6: 0) != 0 )
+    v23 = 15;
+    v5 = qword_897EB28;
+    v6 = (volatile signed __int64 *)(qword_897EB28 + 64);
+    sub_3523ED0(a1: qword_897EB28 + 64);
+    sub_4F02DC0(a1: v5, a2: v3, a3: v21, a4: 0); // <-- getfflag located under sub with one arg and one of the args is qword_ or whatever, they add + 64 to it, so basically under sub_ with + 64 in it
+    if ( *v6 != 3 || _InterlockedCompareExchange64(v6, 1, 3) != 3 )
+      sub_9BB0(a1: v6);
+    v7 = *((_QWORD *)v3 + 2);
+    if ( *((_QWORD *)v3 + 3) >= 0x10u )
+      v3 = *(const char **)v3;
+    v8 = sub_8B3850(a1: a1 + 624, a2: v3, a3: v7);
+    v9 = sub_8B2080(a1: v8, a2: "="); // <-- anchor 
+    v10 = v21;
+    if ( v23 >= 0x10 )
+      v10 = (_QWORD *)v21[0];
+    v11 = sub_8B3850(a1: v9, a2: v10, a3: v22);
+    sub_8B2080(a1: v11, a2: "\\n");
+    result = v23;
+    if ( v23 >= 0x10 )
+    {
+      v13 = v21[0];
+      v14 = v21[0];
+      if ( v23 + 1 >= 0x1000 )
+      {
+        v13 = *(_QWORD *)(v21[0] - 8LL);
+        v14 = v21[0] - v13;
+        if ( (unsigned __int64)(v21[0] - v13 - 8) > 0x1F )
+          sub_63F8140(a1: v13);
+      }
+      return sub_4EC5090(a1: v13, a2: v14);
+    }
+  }
+  else
   {
-    __eh34_enter_wind_state(-1, 0);
-    Src[0] = 0;
-    v20 = 0;
-    v21 = 15;
-    v5 = qword_8A927F8;
-    v6 = qword_8A927F8 + 64;
-    v17 = qword_8A927F8 + 64;
-    v18 = 1;
-    sub_89F0(a1: qword_8A927F8 + 64, a2: 0);
-    __wind
-    {
-      sub_498D9B0(a1: v5, a2: v3, a3: Src, a4: 0); // <-- getfflag
-    }
-    __unwind
-    {
-      sub_787CC0(a1: &v17);
-    }
-    __wind
-    {
-      sub_8B30(a1: v6);
-      v7 = v3[2];
-      if ( v3[3] >= 0x10u )
-        v3 = (_QWORD *)*v3;
-    }
-    __unwind
-    {
-      sub_4974AF0();
-    }
-    v8 = sub_8548F0(a1: a1 + 632, a2: v3, a3: v7);
-    v9 = sub_852F00(a1: v8, a2: "="); // <-- anchor
-    v10 = Src;
-    if ( v21 >= 0x10 )
-      v10 = (_QWORD *)Src[0];
-    v11 = sub_8548F0(a1: v9, a2: v10, a3: v20);
-    sub_852F00(a1: v11, a2: "\\n");
+    v15 = v3;
+    if ( *((_QWORD *)v3 + 3) >= 0x10u )
+      v15 = *(const char **)v3;
+    v16 = sub_8B3850(a1: a1 + 624, a2: v15, a3: *((_QWORD *)v3 + 2));
+    v17 = sub_8B2080(a1: v16, a2: "= Error-not-set");
+    sub_8B2080(a1: v17, a2: "\\n");
+    if ( *((_QWORD *)v3 + 3) >= 0x10u )
 ```
 
-so the offset is 0x4977B90
+so the offset is 0x4F02DC0
 
 
 # SetFFlag
