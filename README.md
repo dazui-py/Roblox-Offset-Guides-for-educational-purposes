@@ -6,11 +6,11 @@ Repository with various Roblox offsets guides, explaining how to find them and w
 
 **NOTE**: I use community driven offset names, so if something is named weirdly, or doesn't match the function it is NOT my fault, I simply make guides, but I don't make up the names.
 
-> [!IMPORTANT]
+> [!INFO]
 >
-> **Not updated to version-70bb79661b974de9** (latest)
+> **Updated to version-70bb79661b974de9** (latest)
 >
-> **Issues may occur.**
+> **No issues!**
 
 # DISCLAIMER
 
